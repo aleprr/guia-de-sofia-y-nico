@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guía Experimental: Densidad de Líquidos</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f8fafc;
+            color: #222;
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto 40px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(44,62,80,0.08);
+            padding: 40px 32px 32px 32px;
+        }
+        h1 {
+            color: #2563eb;
+            text-align: center;
+            margin-bottom: 32px;
+            font-size: 2.2em;
+            letter-spacing: 1px;
+        }
+        h2 {
+            color: #1e293b;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-left: 4px solid #2563eb;
+            padding-left: 10px;
+            font-size: 1.3em;
+        }
+        h3 {
+            color: #2563eb;
+            margin-top: 24px;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        p, ul, ol {
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        ul, ol {
+            margin-bottom: 18px;
+            margin-left: 24px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 24px;
+            background: #f1f5f9;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.04);
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #e0e7ef;
+            color: #2563eb;
+            font-weight: 600;
+        }
+        tr:nth-child(even) td {
+            background: #f8fafc;
+        }
+        tr:hover td {
+            background: #e0e7ef;
+        }
+        @media (max-width: 700px) {
+            main { padding: 16px 4vw; }
+            h1 { font-size: 1.3em; }
+            h2 { font-size: 1.1em; }
+            table, th, td { font-size: 0.95em; }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Guía Experimental: Densidad de Líquidos</h1>
+
+    <h2>Objetivo General</h2>
+    <p>
+        Medir experimentalmente la densidad de dos líquidos aplicando el principio de Arquímedes y comparar los resultados con un método tradicional.
+    </p>
+
+    <h2>Objetivos Específicos</h2>
+    <ul>
+        <li>Aplicar el principio de Arquímedes para determinar la densidad de dos líquidos diferentes.</li>
+        <li>Utilizar un método tradicional para medir la densidad de los mismos líquidos.</li>
+        <li>Comparar y analizar los resultados obtenidos por ambos métodos.</li>
+        <li>Identificar posibles fuentes de error experimental.</li>
+    </ul>
+
+    <h2>Marco Teórico</h2>
+    <p>
+        La <strong>densidad</strong> (\(\rho\)) es la relación entre la masa (\(m\)) y el volumen (\(V\)) de una sustancia:
+    </p>
+    <p style="text-align:center;">
+        \[\rho = \frac{m}{V}\]
+    </p>
+    <p>
+        El <strong>principio de Arquímedes</strong> establece que un cuerpo total o parcialmente sumergido en un fluido experimenta un empuje hacia arriba igual al peso del fluido desalojado:
+    </p>
+    <p style="text-align:center;">
+        \[E = \rho_{líquido} \cdot V_{objeto} \cdot g\]
+    </p>
+    <p>
+        Donde \(E\) es el empuje, \(\rho_{líquido}\) la densidad del líquido, \(V_{objeto}\) el volumen del objeto sumergido y \(g\) la aceleración de la gravedad.
+    </p>
+    <p>
+        <strong>Método tradicional:</strong> La densidad se puede medir directamente midiendo la masa de un volumen conocido de líquido usando una balanza y una probeta, o con un picnómetro.
+    </p>
+
+    <h2>Modelo de Cálculo</h2>
+    <h3>Usando el Principio de Arquímedes</h3>
+    <ol>
+        <li>Se pesa un objeto sólido (de volumen conocido) en aire (\(m_{aire}\)).</li>
+        <li>Se sumerge el objeto en el líquido y se mide el peso aparente (\(m_{líquido}\)).</li>
+        <li>El empuje (\(E\)) es la diferencia de peso:
+            <p style="text-align:center;">
+                \[E = m_{aire} - m_{líquido}\]
+            </p>
+        </li>
+        <li>La densidad del líquido:
+            <p style="text-align:center;">
+                \[\rho_{líquido} = \frac{E}{V_{objeto} \cdot g}\]
+            </p>
+            <p style="text-align:center;">
+                \[\rho_{líquido} = \frac{m_{aire} - m_{líquido}}{V_{objeto} \cdot g}\]
+            </p>
+        </li>
+    </ol>
+    <h3>Método Tradicional</h3>
+    <ol>
+        <li>Medir un volumen conocido de líquido (\(V\)).</li>
+        <li>Medir la masa del líquido (\(m\)).</li>
+        <li>Calcular la densidad:
+            <p style="text-align:center;">
+                \[\rho = \frac{m}{V}\]
+            </p>
+        </li>
+    </ol>
+
+    <h2>Montaje Experimental</h2>
+    <ul>
+        <li>Balanza digital</li>
+        <li>Probeta graduada</li>
+        <li>Picnómetro (opcional)</li>
+        <li>Cuerpo sólido de volumen conocido (por ejemplo, cilindro metálico)</li>
+        <li>Hilo delgado</li>
+        <li>Dos líquidos a analizar</li>
+        <li>Soporte para sumergir el objeto</li>
+    </ul>
+
+    <h2>Procedimiento</h2>
+    <ol>
+        <li>
+            <strong>Medición con Arquímedes:</strong>
+            <ul>
+                <li>Pesar el objeto en aire.</li>
+                <li>Llenar un recipiente con el primer líquido.</li>
+                <li>Atar el objeto con el hilo y sumergirlo completamente sin tocar las paredes.</li>
+                <li>Medir el peso aparente del objeto sumergido.</li>
+                <li>Repetir con el segundo líquido.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Medición tradicional:</strong>
+            <ul>
+                <li>Medir un volumen conocido de cada líquido con la probeta.</li>
+                <li>Pesar la probeta vacía y luego con el líquido.</li>
+                <li>Calcular la masa del líquido por diferencia.</li>
+                <li>Repetir para ambos líquidos.</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>Tablas de Datos</h2>
+    <h3>Tabla 1. Datos para el método de Arquímedes</h3>
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Líquido</th>
+            <th>Masa en aire (g)</th>
+            <th>Masa sumergido (g)</th>
+            <th>Empuje (g)</th>
+            <th>Volumen objeto (cm³)</th>
+            <th>Densidad (g/cm³)</th>
+            <th>Temperatura (&deg;C)</th>
+            <th>Observaciones</th>
+        </tr>
+        <tr>
+            <td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+    </table>
+
+    <h3>Tabla 2. Datos para el método tradicional</h3>
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Líquido</th>
+            <th>Masa probeta vacía (g)</th>
+            <th>Masa probeta + líquido (g)</th>
+            <th>Masa líquido (g)</th>
+            <th>Volumen (cm³)</th>
+            <th>Densidad (g/cm³)</th>
+            <th>Temperatura (&deg;C)</th>
+            <th>Observaciones</th>
+        </tr>
+        <tr>
+            <td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+    </table>
+
+    <h2>Tabla de Resultados</h2>
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Líquido</th>
+            <th>Densidad (Arquímedes) (g/cm³)</th>
+            <th>Densidad (Tradicional) (g/cm³)</th>
+            <th>Diferencia absoluta (g/cm³)</th>
+            <th>Diferencia relativa (%)</th>
+            <th>Temperatura (&deg;C)</th>
+            <th>Observaciones</th>
+        </tr>
+        <tr>
+            <td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+    </table>
+
+    <h2>Conclusiones</h2>
+    <ul>
+        <li>Comparar los valores de densidad obtenidos por ambos métodos y analizar la precisión de cada uno.</li>
+        <li>Discutir posibles fuentes de error experimental y cómo podrían afectar los resultados.</li>
+        <li>Reflexionar sobre la importancia del principio de Arquímedes y los métodos tradicionales en la determinación de densidades.</li>
+    </ul>
+
+    <h2>Autoevaluación y Metacognición</h2>
+    <ol>
+        <li>
+            ¿Qué aprendiste sobre la medición de densidad utilizando el principio de Arquímedes y el método tradicional? Explica con tus propias palabras.
+        </li>
+        <li>
+            ¿Qué dificultades encontraste durante el desarrollo del experimento y cómo las solucionaste?
+        </li>
+        <li>
+            ¿Cómo podrías mejorar tu procedimiento experimental si tuvieras que repetir la práctica?
+        </li>
+        <li>
+            ¿Por qué es importante comparar diferentes métodos para medir la densidad? ¿Qué ventajas y desventajas encontraste en cada uno?
+        </li>
+        <li>
+            Reflexiona sobre tu proceso de aprendizaje en esta experiencia: ¿qué estrategias te ayudaron a comprender mejor los conceptos y procedimientos?
+        </li>
+    </ol>
+</main>
+</body>
+</html>
